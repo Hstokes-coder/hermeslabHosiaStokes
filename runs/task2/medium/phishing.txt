@@ -1,0 +1,3 @@
+Incident Name: Phishing Attempt
+Severity: Medium
+Description: User reported receiving suspicious emails attempting to steal credentials.

@@ -1,0 +1,3 @@
+Incident Name: Failed Login Attempt
+Severity: Low
+Description: Single failed login attempt detected.

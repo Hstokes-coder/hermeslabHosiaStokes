@@ -1,0 +1,3 @@
+Incident Name: Outdated Software
+Severity: Medium
+Description: Detected usage of deprecated software versions with known vulnerabilities.

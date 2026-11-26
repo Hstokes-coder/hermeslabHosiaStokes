@@ -1,0 +1,3 @@
+Incident Name: Informational Alert
+Severity: Low
+Description: System generated alert indicating normal activity.
