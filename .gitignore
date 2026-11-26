@@ -1,0 +1,69 @@
+# ------------------------------------------------------------
+# Credentials and secrets — never commit these
+# ------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+secrets/
+.secrets/
+credentials.json
+*credentials*.json
+client_secret*.json
+service-account*.json
+token.json
+*.token
+.netrc
+.npmrc
+.pypirc
+.git-credentials
+.hermes/auth*
+.hermes/config.local*
+.claude/settings.local.json
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*.ppk
+known_hosts
+authorized_keys
+
+# ------------------------------------------------------------
+# Python
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+
+# ------------------------------------------------------------
+# OS / editor clutter
+# ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# ------------------------------------------------------------
+# NOTE: Log files (*.log, auth.log, etc.) are intentionally NOT
+# ignored. The simulated authentication logs are part of the
+# submission evidence and must be committed.
+# ------------------------------------------------------------
