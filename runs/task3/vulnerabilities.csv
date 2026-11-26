@@ -1,0 +1,7 @@
+Asset,Vulnerability,Impact,Likelihood
+Web Server,SQL Injection,5,5
+Database,Weak Password,5,4
+Workstation,Outdated Software,3,4
+Mail Server,Phishing Exposure,4,4
+File Server,Weak Permissions,4,3
+Router,Outdated Firmware,3,2
