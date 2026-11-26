@@ -1,0 +1,29 @@
+Nov 25 12:00:01 sshd[1234]: Did not receive identification string from 192.0.2.10
+Nov 25 12:00:02 sshd[1235]: Failed password for invalid user admin from 192.0.2.10 port 22 ssh2
+Nov 25 12:00:03 sshd[1236]: Failed password for invalid user guest from 192.0.2.10 port 22 ssh2
+Nov 25 12:00:04 sshd[1237]: Failed password for invalid user root from 192.0.2.10 port 22 ssh2
+Nov 25 12:00:05 sshd[1238]: Connection closed by invalid user user from 192.0.2.10 port 22
+Nov 25 12:00:06 sshd[1239]: Did not receive identification string from 192.0.2.10
+Nov 25 12:00:07 sshd[1240]: Failed password for invalid user admin from 192.0.2.10 port 22 ssh2
+Nov 25 12:00:08 sshd[1241]: Failed password for invalid user guest from 192.0.2.10 port 22 ssh2
+Nov 25 12:00:09 sshd[1242]: Did not receive identification string from 192.0.2.20
+Nov 25 12:00:10 sshd[1243]: Failed password for invalid user admin from 192.0.2.20 port 22 ssh2
+Nov 25 12:00:11 sshd[1244]: Failed password for invalid user guest from 192.0.2.20 port 22 ssh2
+Nov 25 12:00:12 sshd[1245]: Failed password for invalid user root from 192.0.2.20 port 22 ssh2
+Nov 25 12:00:13 sshd[1246]: Failed password for invalid user user from 192.0.2.20 port 22
+Nov 25 12:00:14 sshd[1247]: Did not receive identification string from 192.0.2.20
+Nov 25 12:00:15 sshd[1248]: Did not receive identification string from 192.0.2.30
+Nov 25 12:00:16 sshd[1249]: Failed password for invalid user admin from 192.0.2.30 port 22 ssh2
+Nov 25 12:00:17 sshd[1250]: Failed password for invalid user guest from 192.0.2.30 port 22 ssh2
+Nov 25 12:00:18 sshd[1251]: Did not receive identification string from 192.0.2.30
+Nov 25 12:00:19 sshd[1252]: Did not receive identification string from 192.0.2.40
+Nov 25 12:00:20 sshd[1253]: Accepted password for user from 192.0.2.40 port 22
+Nov 25 12:00:21 sshd[1254]: Accepted password for admin from 192.0.2.40 port 22
+Nov 25 12:00:22 sshd[1255]: Did not receive identification string from 192.0.2.40
+Nov 25 12:00:23 sshd[1256]: Accepted password for guest from 192.0.2.40 port 22
+Nov 25 12:00:24 sshd[1257]: Did not receive identification string from 192.0.2.40
+Nov 25 12:00:25 sshd[1258]: Accepted password for root from 192.0.2.40 port 22
+Nov 25 12:00:26 sshd[1259]: Did not receive identification string from 192.0.2.40
+Nov 25 12:00:27 sshd[1260]: Did not receive identification string from 192.0.2.40
+Nov 25 12:00:28 sshd[1261]: Accepted password for user from 192.0.2.40 port 22
+Nov 25 12:00:29 sshd[1262]: Did not receive identification string from 192.0.2.40
