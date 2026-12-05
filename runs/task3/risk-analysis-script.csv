@@ -1,0 +1,7 @@
+Asset,Vulnerability,Risk Score,Classification
+Web Server,SQL Injection,25,Critical
+Database,Weak Password,20,Critical
+Mail Server,Phishing Exposure,16,High
+File Server,Weak Permissions,12,Medium
+Workstation,Outdated Software,12,Medium
+Router,Outdated Firmware,6,Low
